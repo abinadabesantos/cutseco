@@ -83,7 +83,14 @@ def container(p):
     campos = dict(media_type="REELS", video_url=p["video_url"], caption=p["legenda"], share_to_feed="true")
     if p.get("capa_url"):
         campos["cover_url"] = p["capa_url"]
-    cont = meta("POST", IG + "/media", **campos)["id"]
+    if p.get("collab"):
+        try:    # convite de collab nunca segura o post: se a API recusar, publica sem ele
+            cont = meta("POST", IG + "/media", collaborators=json.dumps(p["collab"]), **campos)["id"]
+        except RuntimeError as e:
+            print("  collab recusado (%s); publico sem o convite" % e, flush=True)
+            cont = meta("POST", IG + "/media", **campos)["id"]
+    else:
+        cont = meta("POST", IG + "/media", **campos)["id"]
     for _ in range(120):
         st = meta("GET", cont, fields="status_code,status")
         if st.get("status_code") == "FINISHED":
