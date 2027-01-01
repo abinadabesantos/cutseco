@@ -2101,6 +2101,19 @@
       "capa_url": "https://github.com/abinadabesantos/cutseco/releases/download/videos/20270102-1800-c4e0d099.jpg",
       "capa_asset": 985267590,
       "status": "pendente"
+    },
+    {
+      "id": "20270102-2100-7497fe71",
+      "nome": "O Bitelo queria ser policial",
+      "corte": "../../../cutseco/cortes/narrado/O Bitelo queria ser policial/O Bitelo queria ser policial",
+      "quando": "2027-01-02T21:00:00-03:00",
+      "legenda": "Antes de virar atleta, o Bitelo sonhava em ser policial. A farda não veio, mas ele entrou no túnel do batalhão e encarou uma volta na viatura da ROTA com o Tenente Breno.\n\nFonte: Tenente Breno Freire\n\n#maxtitanium #bitelo #tenentebreno #maromba",
+      "collab": [],
+      "video_url": "https://github.com/abinadabesantos/cutseco/releases/download/videos/20270102-2100-7497fe71.mp4",
+      "video_asset": 985272155,
+      "capa_url": "https://github.com/abinadabesantos/cutseco/releases/download/videos/20270102-2100-7497fe71.jpg",
+      "capa_asset": 985272418,
+      "status": "pendente"
     }
   ]
 }
