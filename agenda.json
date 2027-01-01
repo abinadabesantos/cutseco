@@ -2049,6 +2049,19 @@
       "capa_url": "https://github.com/abinadabesantos/cutseco/releases/download/videos/20270101-1800-682abe9e.jpg",
       "capa_asset": 985240513,
       "status": "pendente"
+    },
+    {
+      "id": "20270101-2100-021ce49b",
+      "nome": "Bitelo na viatura da ROTA",
+      "corte": "../../../cutseco/cortes/tenentebreno/UNKV_yHSX_g/Bitelo na viatura da ROTA",
+      "quando": "2027-01-01T21:00:00-03:00",
+      "legenda": "O desafio era simples: uma volta na viatura da ROTA sem o Bitelo passar mal. Será que o grandão aguentou a pressão? 😂\n\nFonte: Tenente Breno Freire\n\n#maxtitanium #bitelo #tenentebreno #maromba",
+      "collab": [],
+      "video_url": "https://github.com/abinadabesantos/cutseco/releases/download/videos/20270101-2100-021ce49b.mp4",
+      "video_asset": 985247482,
+      "capa_url": "https://github.com/abinadabesantos/cutseco/releases/download/videos/20270101-2100-021ce49b.jpg",
+      "capa_asset": 985248608,
+      "status": "pendente"
     }
   ]
 }
